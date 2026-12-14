@@ -16,7 +16,7 @@ I’m a **researcher** currently pursuing a **Master of Computer Applications (M
 
 At **GM University** in Davanagere, Karnataka, I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**.
 
-I led the organizing team for the national-level hackathons at **IGNITTRON 2K2K** and **IGNITTRON 2K25**. I also helped organize **Hack Momentum**, a hackathon held during **Tech Carnival 2K26**.
+I led the organizing team for the national-level hackathons at **IGNITRON 2K2K** and **IGNITRON 2K25**. As **Chief Coordinator of Tech Carnival 2K26**, I helped organize **Hack Momentum**, the festival’s hackathon.
 
 ## 🏆 Achievements
 
