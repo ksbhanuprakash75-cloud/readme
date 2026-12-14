@@ -42,6 +42,11 @@ I **led the organizing team** for the national-level hackathons at **IGNITRON 2K
 
 </details>
 
+## 🛠️ Technologies I Know
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
 ## 🏆 Achievements
 
 - 🎓 **BCA University Topper** — I ranked first in GM University’s BCA program.
