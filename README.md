@@ -12,11 +12,35 @@
 
 ## 👨‍💻 About Me
 
-I’m a **researcher** currently pursuing a **Master of Computer Applications (MCA)** with a specialization in **Cyber Security**. I have **advanced skills in open-source intelligence (OSINT)** and **train fellow students** in practical technical skills.
+*Click the arrow beside a badge to hide or show the details.*
+
+<details open>
+<summary><img src="https://img.shields.io/badge/Researcher-MCA%20in%20Cyber%20Security-1D4ED8?style=flat&amp;labelColor=253248" alt="Researcher · MCA in Cyber Security" align="middle"></summary>
+
+I’m a **researcher** currently pursuing a **Master of Computer Applications (MCA)** with a specialization in **Cyber Security**.
+
+</details>
+
+<details open>
+<summary><img src="https://img.shields.io/badge/Advanced%20OSINT-Technical%20Training-0F766E?style=flat&amp;labelColor=253248" alt="Advanced OSINT · Technical Training" align="middle"></summary>
+
+I have **advanced skills in open-source intelligence (OSINT)** and **train fellow students** in practical technical skills.
+
+</details>
+
+<details open>
+<summary><img src="https://img.shields.io/badge/Student%20Affairs-Club%20Member-6D28D9?style=flat&amp;labelColor=253248" alt="Student Affairs · Club Member" align="middle"></summary>
 
 At **GM University** in Davanagere, Karnataka, I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**.
 
+</details>
+
+<details open>
+<summary><img src="https://img.shields.io/badge/Hackathon%20Lead-Chief%20Coordinator-BE123C?style=flat&amp;labelColor=253248" alt="Hackathon Lead · Chief Coordinator" align="middle"></summary>
+
 I **led the organizing team** for the national-level hackathons at **IGNITRON 2K2K** and **IGNITRON 2K25**. As **Chief Coordinator** of Tech Carnival 2K26, I helped organize **Hack Momentum**, the festival’s hackathon.
+
+</details>
 
 ## 🏆 Achievements
 
