@@ -12,9 +12,9 @@
 
 ## 👨‍💻 About Me
 
-I’m a **Bachelor of Computer Applications (BCA)** student in the **Faculty of Computing and IT (FCIT)** at **GM University** in Davanagere, Karnataka.
+I’m currently pursuing a **Master of Computer Applications (MCA)** with a specialization in **Cyber Security**. I have advanced skills in **open-source intelligence (OSINT)** and train fellow students in practical technical skills.
 
-I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**. I teach technical skills to fellow students and help organize campus events, including **Hack Momentum**, a hackathon held during **Tech Carnival 2K26**.
+At **GM University** in Davanagere, Karnataka, I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**. I help organize campus events, including **Hack Momentum**, a hackathon held during **Tech Carnival 2K26**.
 
 ## 🏆 Achievements
 
