@@ -12,11 +12,11 @@
 
 ## 👨‍💻 About Me
 
-I’m a **researcher** currently pursuing a **Master of Computer Applications (MCA)** with a specialization in **Cyber Security**. I have advanced skills in **open-source intelligence (OSINT)** and train fellow students in practical technical skills.
+I’m a **researcher** currently pursuing a **Master of Computer Applications (MCA)** with a specialization in **Cyber Security**. I have **advanced skills in open-source intelligence (OSINT)** and **train fellow students** in practical technical skills.
 
 At **GM University** in Davanagere, Karnataka, I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**.
 
-I led the organizing team for the national-level hackathons at **IGNITRON 2K2K** and **IGNITRON 2K25**. As **Chief Coordinator of Tech Carnival 2K26**, I helped organize **Hack Momentum**, the festival’s hackathon.
+I **led the organizing team** for the national-level hackathons at **IGNITRON 2K2K** and **IGNITRON 2K25**. As **Chief Coordinator** of Tech Carnival 2K26, I helped organize **Hack Momentum**, the festival’s hackathon.
 
 ## 🏆 Achievements
 
