@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I’m Bhanuprakash K S 👋</h1>
+<h1 align="center"><img src="./assets/name.svg" width="820" alt="Hi, I’m Bhanuprakash K S 👋"></h1>
 
 <p align="center">
   <strong>Student leader at GM University</strong><br>
