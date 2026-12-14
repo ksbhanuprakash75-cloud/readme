@@ -10,8 +10,8 @@
 @keyframes type { 0%,95%,100% {clip-path:inset(0 100% 0 0)} 40%,76% {clip-path:inset(0 0 0 0)} }
 @keyframes move {0%,95%,100% {transform:translateX(-450px)} 40%,76% {transform:translateX(0)}}
 @keyframes blink {50% {opacity:0}}
-.name {animation:type 5s steps(15) infinite;clip-path:inset(0);transform-box:fill-box}
-.cursor {animation:move 5s steps(15) infinite, blink .84s step-end infinite}
+.name {animation:type 1s steps(15) infinite;clip-path:inset(0);transform-box:fill-box}
+.cursor {animation:move 1s steps(15) infinite, blink 1s step-end infinite}
 @media (prefers-reduced-motion:reduce){.name,.cursor{animation:none}}
 </style>
 <rect width="820" height="142" rx="18" fill="url(#bg)"/>
