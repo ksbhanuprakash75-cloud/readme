@@ -33,7 +33,7 @@ I have **advanced skills in open-source intelligence (OSINT)** and **train fello
 
 At **GM University** in Davanagere, Karnataka, I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**.
 
-I also serve as **Discipline Secretary** for the **BRA Department**.
+I also serve as **Discipline Secretary** for the **BCA Department**.
 
 </details>
 
