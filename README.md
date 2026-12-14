@@ -33,6 +33,8 @@ I have **advanced skills in open-source intelligence (OSINT)** and **train fello
 
 At **GM University** in Davanagere, Karnataka, I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**.
 
+I also serve as **Discipline Secretary** for the **BRA Department**.
+
 </details>
 
 <details open>
@@ -43,6 +45,11 @@ I **led the organizing team** for the national-level hackathons at **IGNITRON 2K
 </details>
 
 ## 🛠️ Skills and Tools
+
+**Software Development**
+
+![Full-Stack Developer](https://img.shields.io/badge/Full--Stack%20Developer-0369A1?style=for-the-badge)
+![Vibe Coder](https://img.shields.io/badge/Vibe%20Coder-7C3AED?style=for-the-badge)
 
 **Programming Languages**
 
