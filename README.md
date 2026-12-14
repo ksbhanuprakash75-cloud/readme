@@ -1,0 +1,41 @@
+<h1 align="center">Hi, I’m Bhanuprakash K S 👋</h1>
+
+<p align="center">
+  <strong>Student leader at GM University</strong><br>
+  Davanagere, Karnataka, India
+</p>
+
+<p align="center">
+  <a href="https://github.com/ksbhanuprakash75-cloud?tab=repositories"><img alt="Browse my GitHub repositories" src="https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/bhanuprakash-k-s-b48578341/"><img alt="Connect with me on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"></a>
+</p>
+
+## 👨‍💻 About Me
+
+I’m a **Bachelor of Computer Applications (BCA)** student in the **Faculty of Computing and IT (FCIT)** at **GM University** in Davanagere, Karnataka.
+
+I’m a **core member of Student Affairs** and a member of the **Coding, App & Web Development Club**. I teach technical skills to fellow students and help organize campus events, including **Hack Momentum**, a hackathon held during **Tech Carnival 2K26**.
+
+## 🏆 Achievements
+
+- 🎓 **BCA University Topper** — I ranked first in GM University’s BCA program.
+- 🥇 **Poster Presentation** — I won first place in a competition with 70 teams.
+- 🥈 **Innovation Workshop** — I earned second place at a workshop that brought together participants from multiple departments at GM University.
+
+## 💻 My GitHub Repositories
+
+- [AyushHealth-Lab](https://github.com/ksbhanuprakash75-cloud/AyushHealth-Lab) — Patient Health Record Lookup using AVL Trees and Hash Tables · Python
+- [snake-and-ladder](https://github.com/ksbhanuprakash75-cloud/snake-and-ladder) · JavaScript
+- [bhanu](https://github.com/ksbhanuprakash75-cloud/bhanu) · JavaScript
+- [ai-chartbot](https://github.com/ksbhanuprakash75-cloud/ai-chartbot) · TypeScript
+- [bus-booking-system](https://github.com/ksbhanuprakash75-cloud/bus-booking-system) · TypeScript
+- [identify-phishing-link](https://github.com/ksbhanuprakash75-cloud/identify-phishing-link)
+- [file-integrity-check](https://github.com/ksbhanuprakash75-cloud/file-integrity-check)
+- [password-strength-checker](https://github.com/ksbhanuprakash75-cloud/password-strength-checker)
+- [teralens](https://github.com/ksbhanuprakash75-cloud/teralens) · TypeScript
+
+[View all repositories on GitHub](https://github.com/ksbhanuprakash75-cloud?tab=repositories)
+
+## 🔗 Let’s Connect
+
+[GitHub](https://github.com/ksbhanuprakash75-cloud) · [LinkedIn](https://www.linkedin.com/in/bhanuprakash-k-s-b48578341/)
