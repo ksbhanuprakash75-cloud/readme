@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="142" viewBox="0 0 820 142" role="img" aria-labelledby="title">
-<title id="title">Hi, I’m Bhanuprakash K S</title>
+<title id="title">Hi, I’m Bhanuprakash</title>
 <defs>
   <linearGradient id="ink">
     <stop stop-color="#49f5d6"/><stop offset=".5" stop-color="#6dcaff"/><stop offset="1" stop-color="#c2a2ff"/>
@@ -7,17 +7,17 @@
   <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#071f2c"/><stop offset="1" stop-color="#191634"/></linearGradient>
 </defs>
 <style>
-@keyframes type { 0%,95%,100% {clip-path:inset(0 100% 0 0)} 40%,76% {clip-path:inset(0 0 0 0)} }
-@keyframes move {0%,95%,100% {transform:translateX(-450px)} 40%,76% {transform:translateX(0)}}
+@keyframes type { 0%,95%,100% {clip-path:inset(0 100% 0 0)} 52%,82% {clip-path:inset(0 0 0 0)} }
+@keyframes move {0%,95%,100% {transform:translateX(-360px)} 52%,82% {transform:translateX(0)}}
 @keyframes blink {50% {opacity:0}}
-.name {animation:type 1s steps(15) infinite;clip-path:inset(0);transform-box:fill-box}
-.cursor {animation:move 1s steps(15) infinite, blink 1s step-end infinite}
+.name {animation:type 3s steps(12) infinite;clip-path:inset(0);transform-box:fill-box}
+.cursor {animation:move 3s steps(12) infinite, blink 1s step-end infinite}
 @media (prefers-reduced-motion:reduce){.name,.cursor{animation:none}}
 </style>
 <rect width="820" height="142" rx="18" fill="url(#bg)"/>
 <g font-family="monospace" font-weight="bold">
-<text x="79" y="87" fill="#eef6ff" font-size="42" textLength="175" lengthAdjust="spacingAndGlyphs">Hi, I’m</text>
-<text class="name" x="282" y="87" font-size="50" textLength="450" lengthAdjust="spacingAndGlyphs" fill="url(#ink)">Bhanuprakash K S</text>
+<text x="124" y="87" fill="#eef6ff" font-size="42" textLength="175" lengthAdjust="spacingAndGlyphs">Hi, I’m</text>
+<text class="name" x="327" y="87" font-size="50" textLength="360" lengthAdjust="spacingAndGlyphs" fill="url(#ink)">Bhanuprakash</text>
 </g>
-<rect class="cursor" x="735" y="46" width="4" height="52" rx="2" fill="#c2a2ff"/>
+<rect class="cursor" x="690" y="46" width="4" height="52" rx="2" fill="#c2a2ff"/>
 </svg>
