@@ -1,4 +1,4 @@
-<h1 align="center"><img src="./assets/name.svg" width="820" alt="Hi, I’m Bhanuprakash K S 👋"></h1>
+<h1 align="center"><img src="./assets/name.svg" width="820" alt="Hi, I’m Bhanuprakash 👋"></h1>
 
 <p align="center">
   <strong>Student leader at GM University</strong><br>
@@ -42,10 +42,26 @@ I **led the organizing team** for the national-level hackathons at **IGNITRON 2K
 
 </details>
 
-## 🛠️ Technologies I Know
+## 🛠️ Skills and Tools
+
+**Programming Languages**
+
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**Cybersecurity**
+
+![OSINT](https://img.shields.io/badge/OSINT-0F766E?style=for-the-badge)
+![Ethical Hacking](https://img.shields.io/badge/Ethical%20Hacking-4338CA?style=for-the-badge)
+![CrypTool](https://img.shields.io/badge/CrypTool-215A92?style=for-the-badge)
+
+**AI and Automation**
+
+![AI Tools](https://img.shields.io/badge/AI%20Tools-6D28D9?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-C83F51?style=for-the-badge&logo=n8n&logoColor=white)
+
+I use n8n to automate workflows and keep up with new AI tools.
 
 ## 🏆 Achievements
 
