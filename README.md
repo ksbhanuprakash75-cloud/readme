@@ -72,6 +72,7 @@ I **led the organizing team** for the national-level hackathons at **IGNITRON 2K
 ![OSINT](https://img.shields.io/badge/OSINT-0F766E?style=for-the-badge)
 ![Ethical Hacking](https://img.shields.io/badge/Ethical%20Hacking-4338CA?style=for-the-badge)
 ![CrypTool](https://img.shields.io/badge/CrypTool-215A92?style=for-the-badge)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
 
 **AI and Automation**
 
