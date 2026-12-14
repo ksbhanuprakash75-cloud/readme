@@ -24,7 +24,7 @@ I’m a **researcher** currently pursuing a **Master of Computer Applications (M
 <details open>
 <summary><img src="https://img.shields.io/badge/Advanced%20OSINT-Technical%20Training-0F766E?style=flat&amp;labelColor=253248" alt="Advanced OSINT · Technical Training" align="middle"></summary>
 
-I have **advanced skills in open-source intelligence (OSINT)** and **train fellow students** in practical technical skills.
+I have **advanced skills in open-source intelligence (OSINT)** and have **trained 500+ students** in practical technical skills.
 
 </details>
 
@@ -73,6 +73,17 @@ I **led the organizing team** for the national-level hackathons at **IGNITRON 2K
 ![Ethical Hacking](https://img.shields.io/badge/Ethical%20Hacking-4338CA?style=for-the-badge)
 ![CrypTool](https://img.shields.io/badge/CrypTool-215A92?style=for-the-badge)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+
+**API Development**
+
+![REST APIs](https://img.shields.io/badge/REST%20APIs-245A92?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-007E70?style=for-the-badge&logo=fastapi&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-116A59?style=for-the-badge)
+
+**AI and Computer Vision**
+
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-664500?style=for-the-badge&logo=huggingface&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5145BC?style=for-the-badge&logo=opencv&logoColor=white)
 
 **AI and Automation**
 
