@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="142" viewBox="0 0 820 142" role="img" aria-labelledby="title">
+<title id="title">Hi, I’m Bhanuprakash K S</title>
+<defs>
+  <linearGradient id="ink">
+    <stop stop-color="#49f5d6"/><stop offset=".5" stop-color="#6dcaff"/><stop offset="1" stop-color="#c2a2ff"/>
+  </linearGradient>
+  <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#071f2c"/><stop offset="1" stop-color="#191634"/></linearGradient>
+</defs>
+<style>
+@keyframes type { 0% {clip-path:inset(0 100% 0 0)} 100% {clip-path:inset(0 0 0 0)} }
+@keyframes move {from {transform:translateX(-450px)} to {transform:translateX(0)}}
+@keyframes blink {50% {opacity:0}}
+.name {animation:type 1.8s steps(15) both;clip-path:inset(0);transform-box:fill-box}
+.cursor {animation:move 1.8s steps(15) both, blink .84s step-end 3}
+@media (prefers-reduced-motion:reduce){.name,.cursor{animation:none}}
+</style>
+<rect width="820" height="142" rx="18" fill="url(#bg)"/>
+<g font-family="monospace" font-weight="bold">
+<text x="79" y="87" fill="#eef6ff" font-size="42" textLength="175" lengthAdjust="spacingAndGlyphs">Hi, I’m</text>
+<text class="name" x="282" y="87" font-size="50" textLength="450" lengthAdjust="spacingAndGlyphs" fill="url(#ink)">Bhanuprakash K S</text>
+</g>
+<rect class="cursor" x="735" y="46" width="4" height="52" rx="2" fill="#c2a2ff"/>
+</svg>
