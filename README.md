@@ -10,6 +10,8 @@
   <a href="https://www.linkedin.com/in/bhanuprakash-k-s-b48578341/"><img alt="Connect with me on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"></a>
 </p>
 
+[Live portfolio](https://bhanuprakash-ks-portfolio.windyplume1024.chatgpt.site) · [Tunga Vijayanagara Hospital demo](https://tunga-vijayanagara.windyplume1024.chatgpt.site)
+
 ## 👨‍💻 About Me
 
 *Click the arrow beside a badge to hide or show the details.*
@@ -105,9 +107,9 @@ I use n8n to automate workflows and keep up with new AI tools.
 - [bhanu](https://github.com/ksbhanuprakash75-cloud/bhanu) · JavaScript
 - [ai-chartbot](https://github.com/ksbhanuprakash75-cloud/ai-chartbot) · TypeScript
 - [bus-booking-system](https://github.com/ksbhanuprakash75-cloud/bus-booking-system) · TypeScript
-- [identify-phishing-link](https://github.com/ksbhanuprakash75-cloud/identify-phishing-link)
-- [file-integrity-check](https://github.com/ksbhanuprakash75-cloud/file-integrity-check)
-- [password-strength-checker](https://github.com/ksbhanuprakash75-cloud/password-strength-checker)
+- [identify-phishing-link](https://github.com/ksbhanuprakash75-cloud/identify-phishing-link) · [Live demo](https://phishlens-awareness-lab-20261211.windyplume1024.chatgpt.site)
+- [file-integrity-check](https://github.com/ksbhanuprakash75-cloud/file-integrity-check) · [Live demo](https://file-integrity-lab-20261211.windyplume1024.chatgpt.site)
+- [password-strength-checker](https://github.com/ksbhanuprakash75-cloud/password-strength-checker) · [Live demo](https://password-strength-lab-20261211.windyplume1024.chatgpt.site)
 - [teralens](https://github.com/ksbhanuprakash75-cloud/teralens) · TypeScript
 
 [View all repositories on GitHub](https://github.com/ksbhanuprakash75-cloud?tab=repositories)
